@@ -1,0 +1,36 @@
+{
+  "paper_id": "h1_breakfast",
+  "note": "SYNTHETIC paper written for this pilot. Authors, institutions, studies and numbers are fictional.",
+  "title": "School Breakfast and Attendance: A Cluster-Randomized Trial",
+  "authors": [
+    {
+      "name": "Amina Otieno",
+      "affiliation": "Lakeview Institute of Public Health",
+      "country": "Kenya"
+    },
+    {
+      "name": "Peter Lindqvist",
+      "affiliation": "Lakeview Institute of Public Health",
+      "country": "Sweden"
+    }
+  ],
+  "abstract": "We test whether a free school breakfast raises attendance in primary schools. In a cluster-randomized trial covering 48 schools, attendance was 3.1 percentage points higher in breakfast schools. Free breakfast is a promising way to raise attendance in comparable rural settings.",
+  "sections": [
+    [
+      "Introduction",
+      "School feeding is widely promoted, but most evidence on attendance comes from before-after comparisons. We report a randomized evaluation of a breakfast programme."
+    ],
+    [
+      "Methods",
+      "Forty-eight primary schools in western Kenya were randomly assigned to breakfast (24 schools) or control (24 schools), stratified by enrolment size. The trial was preregistered before enrolment began. Daily attendance for 9,640 pupils over one school year was taken from official registers by enumerators blind to arm. The primary analysis was intention-to-treat, using a mixed-effects model with a random intercept for each school."
+    ],
+    [
+      "Results",
+      "Attendance was 3.1 percentage points higher in breakfast schools (95% CI 1.2 to 5.0). No school left the trial. Results were similar when the two largest schools were excluded."
+    ],
+    [
+      "Limitations",
+      "The trial covers one region and one school year. Registers may miss partial-day absence. We did not measure learning outcomes."
+    ]
+  ]
+}

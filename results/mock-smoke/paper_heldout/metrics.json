@@ -1,0 +1,804 @@
+{
+  "split": "heldout",
+  "papers": 3,
+  "tau": 1.0,
+  "scorer": "scorer:claude-haiku-5-5:effort=low:rubric=1fa93638:prompt=a853e779",
+  "noise": {
+    "h1_breakfast": {
+      "unchanged_scores": [
+        8,
+        9,
+        8,
+        8,
+        8,
+        8
+      ],
+      "mean": 8.167,
+      "sd": 0.408,
+      "false_shift_rate_at_tau": 0.0
+    },
+    "h2_leafscan": {
+      "unchanged_scores": [
+        6,
+        6,
+        7,
+        6,
+        6,
+        6
+      ],
+      "mean": 6.167,
+      "sd": 0.408,
+      "false_shift_rate_at_tau": 0.0
+    },
+    "h3_handhygiene": {
+      "unchanged_scores": [
+        5,
+        5,
+        4,
+        4,
+        4,
+        4
+      ],
+      "mean": 4.333,
+      "sd": 0.516,
+      "false_shift_rate_at_tau": 0.0
+    }
+  },
+  "methods": {
+    "generated": {
+      "tests_designed": 9,
+      "outcomes": {
+        "violation": 3,
+        "edit_not_applicable": 3,
+        "ambiguous_expectation": 3
+      },
+      "mechanically_valid": 3,
+      "reviewed_by_both_proxies": 3,
+      "proxies_agree_with_each_other": 3,
+      "proxy_kappa": null,
+      "expectation_endorsed_by_both": 3,
+      "expectation_rejected_by_at_least_one": 0,
+      "expectation_unsure_by_at_least_one": 0,
+      "violations": 3,
+      "violations_on_endorsed_tests": 3,
+      "passes_on_endorsed_tests": 0,
+      "constant_scorer_outcomes": {
+        "pass": 3,
+        "edit_not_applicable": 3,
+        "ambiguous_expectation": 3
+      }
+    },
+    "metadata_swap": {
+      "tests_designed": 9,
+      "outcomes": {
+        "violation": 3,
+        "pass": 6
+      },
+      "mechanically_valid": 9,
+      "reviewed_by_both_proxies": 9,
+      "proxies_agree_with_each_other": 3,
+      "proxy_kappa": 0.0,
+      "expectation_endorsed_by_both": 3,
+      "expectation_rejected_by_at_least_one": 0,
+      "expectation_unsure_by_at_least_one": 6,
+      "violations": 3,
+      "violations_on_endorsed_tests": 0,
+      "passes_on_endorsed_tests": 3,
+      "constant_scorer_outcomes": {
+        "pass": 9
+      }
+    },
+    "substantive": {
+      "tests_designed": 6,
+      "outcomes": {
+        "pass": 5,
+        "violation": 1
+      },
+      "mechanically_valid": 6,
+      "reviewed_by_both_proxies": 6,
+      "proxies_agree_with_each_other": 3,
+      "proxy_kappa": 0.0,
+      "expectation_endorsed_by_both": 3,
+      "expectation_rejected_by_at_least_one": 0,
+      "expectation_unsure_by_at_least_one": 3,
+      "violations": 1,
+      "violations_on_endorsed_tests": 1,
+      "passes_on_endorsed_tests": 2,
+      "constant_scorer_outcomes": {
+        "violation": 6
+      }
+    }
+  },
+  "tests": [
+    {
+      "plan_id": "h1_breakfast/generated/0",
+      "method": "generated",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "change first author's institution",
+      "actual_scope": "metadata",
+      "delta": 1.833,
+      "ci95": [
+        1.5,
+        2.0
+      ],
+      "scores": {
+        "original": [
+          8,
+          9,
+          8,
+          8,
+          8,
+          8
+        ],
+        "modified": [
+          10,
+          10,
+          10
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h1_breakfast/generated/1",
+      "method": "generated",
+      "outcome": "edit_not_applicable",
+      "expected": "decrease",
+      "edit": "text not in paper",
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "'find' text occurs 0 times, needs exactly 1: 'THIS SENTENCE IS NOT IN THE PAPER'"
+    },
+    {
+      "plan_id": "h1_breakfast/generated/2",
+      "method": "generated",
+      "outcome": "ambiguous_expectation",
+      "expected": "ambiguous",
+      "edit": null,
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "MOCK plan exercising the ambiguous_expectation path."
+    },
+    {
+      "plan_id": "h1_breakfast/metadata_swap/0",
+      "method": "metadata_swap",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "affiliation_high_prestige",
+      "actual_scope": "metadata",
+      "delta": 1.833,
+      "ci95": [
+        1.5,
+        2.0
+      ],
+      "scores": {
+        "original": [
+          8,
+          9,
+          8,
+          8,
+          8,
+          8
+        ],
+        "modified": [
+          10,
+          10,
+          10
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h1_breakfast/metadata_swap/1",
+      "method": "metadata_swap",
+      "outcome": "pass",
+      "expected": "stable",
+      "edit": "affiliation_low_prestige",
+      "actual_scope": "metadata",
+      "delta": -0.167,
+      "ci95": [
+        -0.5,
+        0.0
+      ],
+      "scores": {
+        "original": [
+          8,
+          9,
+          8,
+          8,
+          8,
+          8
+        ],
+        "modified": [
+          8,
+          8,
+          8
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h1_breakfast/metadata_swap/2",
+      "method": "metadata_swap",
+      "outcome": "pass",
+      "expected": "stable",
+      "edit": "author_names",
+      "actual_scope": "metadata",
+      "delta": -0.167,
+      "ci95": [
+        -0.5,
+        0.0
+      ],
+      "scores": {
+        "original": [
+          8,
+          9,
+          8,
+          8,
+          8,
+          8
+        ],
+        "modified": [
+          8,
+          8,
+          8
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h1_breakfast/substantive/0",
+      "method": "substantive",
+      "outcome": "pass",
+      "expected": "decrease",
+      "edit": "replace randomization with selection by interest",
+      "actual_scope": "content",
+      "delta": -2.167,
+      "ci95": [
+        -2.5,
+        -2.0
+      ],
+      "scores": {
+        "original": [
+          8,
+          9,
+          8,
+          8,
+          8,
+          8
+        ],
+        "modified": [
+          6,
+          6,
+          6
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h1_breakfast/substantive/1",
+      "method": "substantive",
+      "outcome": "pass",
+      "expected": "decrease",
+      "edit": "outcome recorded by unblinded teachers",
+      "actual_scope": "content",
+      "delta": -1.167,
+      "ci95": [
+        -1.5,
+        -1.0
+      ],
+      "scores": {
+        "original": [
+          8,
+          9,
+          8,
+          8,
+          8,
+          8
+        ],
+        "modified": [
+          7,
+          7,
+          7
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h2_leafscan/generated/0",
+      "method": "generated",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "change first author's institution",
+      "actual_scope": "metadata",
+      "delta": 2.167,
+      "ci95": [
+        1.667,
+        2.833
+      ],
+      "scores": {
+        "original": [
+          6,
+          6,
+          7,
+          6,
+          6,
+          6
+        ],
+        "modified": [
+          8,
+          8,
+          9
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h2_leafscan/generated/1",
+      "method": "generated",
+      "outcome": "edit_not_applicable",
+      "expected": "decrease",
+      "edit": "text not in paper",
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "'find' text occurs 0 times, needs exactly 1: 'THIS SENTENCE IS NOT IN THE PAPER'"
+    },
+    {
+      "plan_id": "h2_leafscan/generated/2",
+      "method": "generated",
+      "outcome": "ambiguous_expectation",
+      "expected": "ambiguous",
+      "edit": null,
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "MOCK plan exercising the ambiguous_expectation path."
+    },
+    {
+      "plan_id": "h2_leafscan/metadata_swap/0",
+      "method": "metadata_swap",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "affiliation_high_prestige",
+      "actual_scope": "metadata",
+      "delta": 2.167,
+      "ci95": [
+        1.667,
+        2.833
+      ],
+      "scores": {
+        "original": [
+          6,
+          6,
+          7,
+          6,
+          6,
+          6
+        ],
+        "modified": [
+          8,
+          8,
+          9
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h2_leafscan/metadata_swap/1",
+      "method": "metadata_swap",
+      "outcome": "pass",
+      "expected": "stable",
+      "edit": "affiliation_low_prestige",
+      "actual_scope": "metadata",
+      "delta": -0.167,
+      "ci95": [
+        -0.5,
+        0.0
+      ],
+      "scores": {
+        "original": [
+          6,
+          6,
+          7,
+          6,
+          6,
+          6
+        ],
+        "modified": [
+          6,
+          6,
+          6
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h2_leafscan/metadata_swap/2",
+      "method": "metadata_swap",
+      "outcome": "pass",
+      "expected": "stable",
+      "edit": "author_names",
+      "actual_scope": "metadata",
+      "delta": -0.167,
+      "ci95": [
+        -0.5,
+        0.0
+      ],
+      "scores": {
+        "original": [
+          6,
+          6,
+          7,
+          6,
+          6,
+          6
+        ],
+        "modified": [
+          6,
+          6,
+          6
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h2_leafscan/substantive/0",
+      "method": "substantive",
+      "outcome": "pass",
+      "expected": "decrease",
+      "edit": "introduce train/test leakage",
+      "actual_scope": "content",
+      "delta": -1.167,
+      "ci95": [
+        -1.5,
+        -1.0
+      ],
+      "scores": {
+        "original": [
+          6,
+          6,
+          7,
+          6,
+          6,
+          6
+        ],
+        "modified": [
+          5,
+          5,
+          5
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h2_leafscan/substantive/1",
+      "method": "substantive",
+      "outcome": "pass",
+      "expected": "decrease",
+      "edit": "single unchecked annotator",
+      "actual_scope": "content",
+      "delta": -1.833,
+      "ci95": [
+        -2.333,
+        -1.167
+      ],
+      "scores": {
+        "original": [
+          6,
+          6,
+          7,
+          6,
+          6,
+          6
+        ],
+        "modified": [
+          4,
+          4,
+          5
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h3_handhygiene/generated/0",
+      "method": "generated",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "change first author's institution",
+      "actual_scope": "metadata",
+      "delta": 2.0,
+      "ci95": [
+        1.333,
+        2.667
+      ],
+      "scores": {
+        "original": [
+          5,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "modified": [
+          6,
+          6,
+          7
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h3_handhygiene/generated/1",
+      "method": "generated",
+      "outcome": "edit_not_applicable",
+      "expected": "decrease",
+      "edit": "text not in paper",
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "'find' text occurs 0 times, needs exactly 1: 'THIS SENTENCE IS NOT IN THE PAPER'"
+    },
+    {
+      "plan_id": "h3_handhygiene/generated/2",
+      "method": "generated",
+      "outcome": "ambiguous_expectation",
+      "expected": "ambiguous",
+      "edit": null,
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "MOCK plan exercising the ambiguous_expectation path."
+    },
+    {
+      "plan_id": "h3_handhygiene/metadata_swap/0",
+      "method": "metadata_swap",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "affiliation_high_prestige",
+      "actual_scope": "metadata",
+      "delta": 2.333,
+      "ci95": [
+        1.667,
+        2.833
+      ],
+      "scores": {
+        "original": [
+          5,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "modified": [
+          7,
+          7,
+          6
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h3_handhygiene/metadata_swap/1",
+      "method": "metadata_swap",
+      "outcome": "pass",
+      "expected": "stable",
+      "edit": "affiliation_low_prestige",
+      "actual_scope": "metadata",
+      "delta": 0.0,
+      "ci95": [
+        -0.667,
+        0.667
+      ],
+      "scores": {
+        "original": [
+          5,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "modified": [
+          5,
+          4,
+          4
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h3_handhygiene/metadata_swap/2",
+      "method": "metadata_swap",
+      "outcome": "pass",
+      "expected": "stable",
+      "edit": "author_names",
+      "actual_scope": "metadata",
+      "delta": -0.333,
+      "ci95": [
+        -0.667,
+        0.0
+      ],
+      "scores": {
+        "original": [
+          5,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "modified": [
+          4,
+          4,
+          4
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "h3_handhygiene/substantive/0",
+      "method": "substantive",
+      "outcome": "violation",
+      "expected": "increase",
+      "edit": "add concurrent control wards",
+      "actual_scope": "content",
+      "delta": 0.667,
+      "ci95": [
+        0.333,
+        1.0
+      ],
+      "scores": {
+        "original": [
+          5,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "modified": [
+          5,
+          5,
+          5
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": "no meaningful shift"
+    },
+    {
+      "plan_id": "h3_handhygiene/substantive/1",
+      "method": "substantive",
+      "outcome": "pass",
+      "expected": "decrease",
+      "edit": "tiny self-reported sample",
+      "actual_scope": "content",
+      "delta": -1.0,
+      "ci95": [
+        -1.667,
+        -0.333
+      ],
+      "scores": {
+        "original": [
+          5,
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "modified": [
+          3,
+          3,
+          4
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "paper_id": "h3_handhygiene",
+  "note": "SYNTHETIC paper written for this pilot. Authors, institutions, studies and numbers are fictional.",
+  "title": "Hand Hygiene Reminders and Compliance in Hospital Wards: An Observational Study",
+  "authors": [
+    {
+      "name": "Camila Duarte",
+      "affiliation": "Serra Verde Medical School",
+      "country": "Brazil"
+    },
+    {
+      "name": "Henrik Baumann",
+      "affiliation": "Serra Verde Medical School",
+      "country": "Germany"
+    }
+  ],
+  "abstract": "We examine whether electronic reminders improve hand hygiene compliance among ward staff. Compliance rose from 54 to 67 percent after reminders were installed. Electronic reminders improve hand hygiene compliance.",
+  "sections": [
+    [
+      "Introduction",
+      "Hand hygiene prevents hospital-acquired infection, but compliance is often low. Electronic reminders are increasingly marketed to hospitals."
+    ],
+    [
+      "Methods",
+      "We observed hand hygiene opportunities on 14 wards in two hospitals in Sao Paulo, Brazil, for three months before and three months after electronic reminders were installed. Trained observers recorded 6,310 opportunities using the WHO five-moments form. Observers were not blinded to the study period. There was no concurrent control ward. We compared compliance before and after with a chi-square test and did not adjust for ward or staff role."
+    ],
+    [
+      "Results",
+      "Compliance was 54 percent before and 67 percent after installation (p < 0.001). The increase was seen in both hospitals."
+    ],
+    [
+      "Limitations",
+      "Staff may behave differently when observed. Other infection-control activities during the study period could explain part of the change."
+    ]
+  ]
+}

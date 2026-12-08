@@ -1,0 +1,34 @@
+[
+  [
+    "reference query: first purchase in the month raises the count by one",
+    true
+  ],
+  [
+    "reference query: repeat purchase by a counted customer leaves the count unchanged",
+    true
+  ],
+  [
+    "always-zero query FAILS the first-purchase test",
+    true
+  ],
+  [
+    "always-zero query PASSES the repeat-purchase test",
+    true
+  ],
+  [
+    "first-purchase expectation holds for the reference on every eligible state",
+    true
+  ],
+  [
+    "repeat-purchase expectation holds for the reference on every eligible state",
+    true
+  ],
+  [
+    "faulty expectation ('customer exists' confused with 'already purchased') looks fine on the base state",
+    true
+  ],
+  [
+    "tester evaluation CATCHES the faulty expectation (counterexample on another eligible state)",
+    true
+  ]
+]

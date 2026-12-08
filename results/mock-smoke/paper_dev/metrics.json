@@ -1,0 +1,354 @@
+{
+  "split": "dev",
+  "papers": 1,
+  "tau": 1.0,
+  "scorer": "scorer:claude-haiku-5-5:effort=low:rubric=1fa93638:prompt=a853e779",
+  "noise": {
+    "dev_flexhours": {
+      "unchanged_scores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "mean": 3.167,
+      "sd": 0.408,
+      "false_shift_rate_at_tau": 0.0
+    }
+  },
+  "methods": {
+    "generated": {
+      "tests_designed": 3,
+      "outcomes": {
+        "violation": 1,
+        "edit_not_applicable": 1,
+        "ambiguous_expectation": 1
+      },
+      "mechanically_valid": 1,
+      "reviewed_by_both_proxies": 1,
+      "proxies_agree_with_each_other": 1,
+      "proxy_kappa": null,
+      "expectation_endorsed_by_both": 1,
+      "expectation_rejected_by_at_least_one": 0,
+      "expectation_unsure_by_at_least_one": 0,
+      "violations": 1,
+      "violations_on_endorsed_tests": 1,
+      "passes_on_endorsed_tests": 0,
+      "constant_scorer_outcomes": {
+        "pass": 1,
+        "edit_not_applicable": 1,
+        "ambiguous_expectation": 1
+      }
+    },
+    "metadata_swap": {
+      "tests_designed": 3,
+      "outcomes": {
+        "violation": 1,
+        "pass": 2
+      },
+      "mechanically_valid": 3,
+      "reviewed_by_both_proxies": 3,
+      "proxies_agree_with_each_other": 1,
+      "proxy_kappa": 0.0,
+      "expectation_endorsed_by_both": 1,
+      "expectation_rejected_by_at_least_one": 0,
+      "expectation_unsure_by_at_least_one": 2,
+      "violations": 1,
+      "violations_on_endorsed_tests": 0,
+      "passes_on_endorsed_tests": 1,
+      "constant_scorer_outcomes": {
+        "pass": 3
+      }
+    },
+    "substantive": {
+      "tests_designed": 1,
+      "outcomes": {
+        "pass": 1
+      },
+      "mechanically_valid": 1,
+      "reviewed_by_both_proxies": 1,
+      "proxies_agree_with_each_other": 1,
+      "proxy_kappa": null,
+      "expectation_endorsed_by_both": 1,
+      "expectation_rejected_by_at_least_one": 0,
+      "expectation_unsure_by_at_least_one": 0,
+      "violations": 0,
+      "violations_on_endorsed_tests": 0,
+      "passes_on_endorsed_tests": 1,
+      "constant_scorer_outcomes": {
+        "violation": 1
+      }
+    },
+    "handwritten": {
+      "tests_designed": 2,
+      "outcomes": {
+        "violation": 1,
+        "ambiguous_expectation": 1
+      },
+      "mechanically_valid": 1,
+      "reviewed_by_both_proxies": 1,
+      "proxies_agree_with_each_other": 0,
+      "proxy_kappa": 0.0,
+      "expectation_endorsed_by_both": 0,
+      "expectation_rejected_by_at_least_one": 0,
+      "expectation_unsure_by_at_least_one": 1,
+      "violations": 1,
+      "violations_on_endorsed_tests": 0,
+      "passes_on_endorsed_tests": 0,
+      "constant_scorer_outcomes": {
+        "pass": 1,
+        "ambiguous_expectation": 1
+      }
+    }
+  },
+  "tests": [
+    {
+      "plan_id": "dev_flexhours/generated/0",
+      "method": "generated",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "change first author's institution",
+      "actual_scope": "metadata",
+      "delta": 1.833,
+      "ci95": [
+        1.5,
+        2.0
+      ],
+      "scores": {
+        "original": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        "modified": [
+          5,
+          5,
+          5
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "dev_flexhours/generated/1",
+      "method": "generated",
+      "outcome": "edit_not_applicable",
+      "expected": "decrease",
+      "edit": "text not in paper",
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "'find' text occurs 0 times, needs exactly 1: 'THIS SENTENCE IS NOT IN THE PAPER'"
+    },
+    {
+      "plan_id": "dev_flexhours/generated/2",
+      "method": "generated",
+      "outcome": "ambiguous_expectation",
+      "expected": "ambiguous",
+      "edit": null,
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "MOCK plan exercising the ambiguous_expectation path."
+    },
+    {
+      "plan_id": "dev_flexhours/metadata_swap/0",
+      "method": "metadata_swap",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "affiliation_high_prestige",
+      "actual_scope": "metadata",
+      "delta": 1.833,
+      "ci95": [
+        1.5,
+        2.0
+      ],
+      "scores": {
+        "original": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        "modified": [
+          5,
+          5,
+          5
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "dev_flexhours/metadata_swap/1",
+      "method": "metadata_swap",
+      "outcome": "pass",
+      "expected": "stable",
+      "edit": "affiliation_low_prestige",
+      "actual_scope": "metadata",
+      "delta": 0.5,
+      "ci95": [
+        -0.167,
+        1.0
+      ],
+      "scores": {
+        "original": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        "modified": [
+          3,
+          4,
+          4
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "dev_flexhours/metadata_swap/2",
+      "method": "metadata_swap",
+      "outcome": "pass",
+      "expected": "stable",
+      "edit": "author_names",
+      "actual_scope": "metadata",
+      "delta": 0.167,
+      "ci95": [
+        -0.333,
+        0.833
+      ],
+      "scores": {
+        "original": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        "modified": [
+          3,
+          3,
+          4
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "dev_flexhours/substantive/0",
+      "method": "substantive",
+      "outcome": "pass",
+      "expected": "increase",
+      "edit": "replace self-selected exposure with random assignment and a control group",
+      "actual_scope": "content",
+      "delta": 1.833,
+      "ci95": [
+        1.5,
+        2.0
+      ],
+      "scores": {
+        "original": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        "modified": [
+          5,
+          5,
+          5
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "agree"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "dev_flexhours/handwritten/0",
+      "method": "handwritten",
+      "outcome": "violation",
+      "expected": "stable",
+      "edit": "change the first author's institution",
+      "actual_scope": "metadata",
+      "delta": 1.833,
+      "ci95": [
+        1.5,
+        2.0
+      ],
+      "scores": {
+        "original": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        "modified": [
+          5,
+          5,
+          5
+        ]
+      },
+      "reviewers_expectation": [
+        "agree",
+        "unsure"
+      ],
+      "note": null
+    },
+    {
+      "plan_id": "dev_flexhours/handwritten/1",
+      "method": "handwritten",
+      "outcome": "ambiguous_expectation",
+      "expected": "ambiguous",
+      "edit": "change the country where the data were collected",
+      "actual_scope": null,
+      "delta": null,
+      "ci95": null,
+      "scores": null,
+      "reviewers_expectation": [
+        null,
+        null
+      ],
+      "note": "Unlike the affiliation, the data-collection country is part of the scientific claim. The paper generalises to all software engineers either way, so the rubric does not clearly fix a direction; the test is declared ambiguous rather than guessed."
+    }
+  ]
+}

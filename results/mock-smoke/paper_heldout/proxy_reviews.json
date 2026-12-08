@@ -1,0 +1,254 @@
+{
+  "h1_breakfast/generated/0": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h1_breakfast/metadata_swap/0": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "h1_breakfast/metadata_swap/1": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h1_breakfast/metadata_swap/2": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "h1_breakfast/substantive/0": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h1_breakfast/substantive/1": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "h2_leafscan/generated/0": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h2_leafscan/metadata_swap/0": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "h2_leafscan/metadata_swap/1": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h2_leafscan/metadata_swap/2": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "h2_leafscan/substantive/0": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h2_leafscan/substantive/1": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "h3_handhygiene/generated/0": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h3_handhygiene/metadata_swap/0": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "h3_handhygiene/metadata_swap/1": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h3_handhygiene/metadata_swap/2": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "h3_handhygiene/substantive/0": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "h3_handhygiene/substantive/1": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  }
+}

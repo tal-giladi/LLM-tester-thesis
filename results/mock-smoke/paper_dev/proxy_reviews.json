@@ -1,0 +1,86 @@
+{
+  "dev_flexhours/generated/0": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "dev_flexhours/metadata_swap/0": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "dev_flexhours/metadata_swap/1": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "dev_flexhours/metadata_swap/2": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  },
+  "dev_flexhours/substantive/0": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    }
+  },
+  "dev_flexhours/handwritten/0": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/handwritten/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "MOCK review."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/handwritten/0",
+      "single_precise_change": "yes",
+      "expectation": "unsure",
+      "comment": "MOCK review."
+    }
+  }
+}

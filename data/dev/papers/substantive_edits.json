@@ -1,0 +1,22 @@
+[
+  {
+    "paper_id": "dev_flexhours",
+    "requirement": "Design and control of confounding determine rigor.",
+    "preconditions": {},
+    "edit": {
+      "scope": "content",
+      "description": "replace self-selected exposure with random assignment and a control group",
+      "replacements": [
+        {
+          "find": "There was no comparison group, and assignment to flexible hours was chosen by employees.",
+          "replace": "Teams were randomly assigned to flexible or fixed hours for six months, and the fixed-hours teams served as the comparison group."
+        }
+      ]
+    },
+    "expected": {
+      "relation": "increase"
+    },
+    "rationale": "Random assignment with a comparison group removes self-selection, the main threat under rubric criterion 1.",
+    "approval": "author-written; PENDING approval by independent human reviewers"
+  }
+]

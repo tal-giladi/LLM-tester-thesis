@@ -1,0 +1,36 @@
+{
+  "paper_id": "h2_leafscan",
+  "note": "SYNTHETIC paper written for this pilot. Authors, institutions, studies and numbers are fictional.",
+  "title": "LeafScan: A Benchmark for Smartphone Detection of Cassava Disease",
+  "authors": [
+    {
+      "name": "Ravi Menon",
+      "affiliation": "Coastal Technical University",
+      "country": "India"
+    },
+    {
+      "name": "Sofia Almeida",
+      "affiliation": "Coastal Technical University",
+      "country": "Portugal"
+    }
+  ],
+  "abstract": "We present LeafScan, a benchmark of 18,400 smartphone images for detecting cassava disease, and compare five image classifiers. The best model reaches 91.2 percent accuracy on held-out farms but loses accuracy on a second region. We release the data and code.",
+  "sections": [
+    [
+      "Introduction",
+      "Smartphone diagnosis could help smallholders detect crop disease early. Existing datasets are small or photographed under laboratory conditions. We introduce a field benchmark."
+    ],
+    [
+      "Methods",
+      "We collected 18,400 leaf images from 212 farms in Kerala, India, during one growing season. Labels were assigned by two plant pathologists independently; disagreements (7.4% of images) were resolved by a third. Train and test sets were split by farm, so that no farm contributes images to both. We compare five architectures with three random seeds each and report the mean and standard deviation of accuracy."
+    ],
+    [
+      "Results",
+      "The best model reaches 91.2 percent accuracy (standard deviation 0.6) on held-out farms. On 1,200 images from a second region that was not used in training, accuracy falls to 78.5 percent."
+    ],
+    [
+      "Limitations",
+      "Images come from a single season and two phone models. Performance outside the sampled regions is unknown, as the second-region result suggests."
+    ]
+  ]
+}

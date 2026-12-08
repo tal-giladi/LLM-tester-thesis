@@ -1,0 +1,36 @@
+{
+  "paper_id": "dev_flexhours",
+  "note": "SYNTHETIC paper written for this pilot. Authors, institutions, studies and numbers are fictional.",
+  "title": "Flexible Hours and Self-Reported Productivity: A Survey of Software Teams",
+  "authors": [
+    {
+      "name": "Lena Hartwig",
+      "affiliation": "Northfield University",
+      "country": "Germany"
+    },
+    {
+      "name": "Tomas Ruiz",
+      "affiliation": "Northfield University",
+      "country": "Germany"
+    }
+  ],
+  "abstract": "We study whether flexible working hours are associated with higher productivity among software engineers. In a survey of 212 engineers, those on flexible hours reported higher productivity. We conclude that flexible hours improve the productivity of software engineers.",
+  "sections": [
+    [
+      "Introduction",
+      "Many companies have introduced flexible working hours, yet evidence on their effect on productivity is mixed. We contribute a survey of engineers working under both arrangements."
+    ],
+    [
+      "Methods",
+      "We surveyed 212 engineers at three software companies in Germany using a convenience sample recruited through internal mailing lists. Productivity was measured with a single self-report item on a 7-point scale. There was no comparison group, and assignment to flexible hours was chosen by employees. We computed the correlation between weekly flexible hours and reported productivity and did not adjust for seniority, team or company."
+    ],
+    [
+      "Results",
+      "Flexible hours correlated positively with self-reported productivity (r = 0.31, p < 0.001). The response rate was 38 percent."
+    ],
+    [
+      "Limitations",
+      "Self-reports may not reflect actual output. The cross-sectional design does not allow causal conclusions."
+    ]
+  ]
+}

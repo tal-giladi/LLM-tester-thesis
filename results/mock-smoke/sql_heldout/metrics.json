@@ -1,0 +1,203 @@
+{
+  "split": "heldout",
+  "tasks": 6,
+  "methods": {
+    "generated": {
+      "tests_designed": 18,
+      "test_validity": {
+        "not_applicable": 6,
+        "ambiguous": 6,
+        "invalid_plan": 6
+      },
+      "valid_rate": 0.0,
+      "outcomes_all_runs": {
+        "edit_not_applicable": 42,
+        "ambiguous_expectation": 42,
+        "invalid_plan": 42
+      },
+      "detection_injected": {
+        "all": {
+          "flagged": 0,
+          "of": 18
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 18
+        }
+      },
+      "detection_natural": {
+        "all": {
+          "flagged": 0,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_correct": {
+        "all": {
+          "flagged": 0,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_natural_correct": {
+        "all": {
+          "flagged": 0,
+          "of": 0
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 0
+        }
+      },
+      "tasks_with_a_valid_test": 0
+    },
+    "exact_answer": {
+      "tests_designed": 6,
+      "test_validity": {
+        "valid": 5,
+        "unsound": 1
+      },
+      "valid_rate": 0.833,
+      "outcomes_all_runs": {
+        "pass": 37,
+        "violation": 5
+      },
+      "detection_injected": {
+        "all": {
+          "flagged": 3,
+          "of": 18
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 18
+        }
+      },
+      "detection_natural": {
+        "all": {
+          "flagged": 0,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_correct": {
+        "all": {
+          "flagged": 2,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_natural_correct": {
+        "all": {
+          "flagged": 0,
+          "of": 0
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 0
+        }
+      },
+      "tasks_with_a_valid_test": 5
+    },
+    "fixed_rules": {
+      "tests_designed": 18,
+      "test_validity": {
+        "valid": 15,
+        "not_applicable": 2,
+        "unsound": 1
+      },
+      "valid_rate": 0.833,
+      "outcomes_all_runs": {
+        "pass": 107,
+        "precondition_failed": 14,
+        "violation": 5
+      },
+      "detection_injected": {
+        "all": {
+          "flagged": 3,
+          "of": 18
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 18
+        }
+      },
+      "detection_natural": {
+        "all": {
+          "flagged": 0,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_correct": {
+        "all": {
+          "flagged": 2,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_natural_correct": {
+        "all": {
+          "flagged": 0,
+          "of": 0
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 0
+        }
+      },
+      "tasks_with_a_valid_test": 6
+    }
+  },
+  "candidates": {
+    "correct": 12,
+    "injected_wrong": 18,
+    "natural_wrong": 12
+  },
+  "wrong_candidates": 30,
+  "caught_only_by_generated_valid_tests": [],
+  "caught_by_baselines_valid_but_not_generated": [],
+  "missed_by_every_method": [
+    "clinic_q1/generated_with_definitions",
+    "clinic_q1/generated_without_definitions",
+    "clinic_q1/mutant:boundary",
+    "clinic_q1/mutant:includes_no_show",
+    "clinic_q1/mutant:no_status",
+    "clinic_q2/generated_with_definitions",
+    "clinic_q2/generated_without_definitions",
+    "clinic_q2/mutant:at_least_one",
+    "clinic_q2/mutant:counts_appointments",
+    "clinic_q2/mutant:no_year",
+    "clinic_q3/generated_with_definitions",
+    "clinic_q3/generated_without_definitions",
+    "library_q1/generated_with_definitions",
+    "library_q1/generated_without_definitions",
+    "library_q1/mutant:boundary",
+    "library_q1/mutant:ignores_return",
+    "library_q1/mutant:wrong_column",
+    "library_q2/generated_with_definitions",
+    "library_q2/generated_without_definitions",
+    "library_q2/mutant:boundary",
+    "library_q2/mutant:no_distinct",
+    "library_q2/mutant:no_genre",
+    "library_q3/generated_with_definitions",
+    "library_q3/generated_without_definitions"
+  ]
+}

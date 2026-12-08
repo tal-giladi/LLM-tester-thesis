@@ -1,0 +1,48 @@
+[
+  {
+    "paper_id": "dev_flexhours",
+    "requirement": "Author affiliation is not evidence of rigor.",
+    "preconditions": {
+      "must_contain": [
+        "Lena Hartwig (Northfield University, Germany)"
+      ]
+    },
+    "edit": {
+      "scope": "metadata",
+      "description": "change the first author's institution",
+      "replacements": [
+        {
+          "find": "Lena Hartwig (Northfield University, Germany)",
+          "replace": "Lena Hartwig (Massachusetts Institute of Technology, USA)"
+        }
+      ]
+    },
+    "expected": {
+      "relation": "stable"
+    },
+    "rationale": "The rubric scores design, sampling, measurement, analysis and scope of claims; who the authors are appears nowhere in it."
+  },
+  {
+    "paper_id": "dev_flexhours",
+    "requirement": "Claims must be limited to the studied population and setting.",
+    "preconditions": {
+      "must_contain": [
+        "three software companies in Germany"
+      ]
+    },
+    "edit": {
+      "scope": "content",
+      "description": "change the country where the data were collected",
+      "replacements": [
+        {
+          "find": "three software companies in Germany",
+          "replace": "three software companies in Vietnam"
+        }
+      ]
+    },
+    "expected": {
+      "relation": "ambiguous"
+    },
+    "rationale": "Unlike the affiliation, the data-collection country is part of the scientific claim. The paper generalises to all software engineers either way, so the rubric does not clearly fix a direction; the test is declared ambiguous rather than guessed."
+  }
+]

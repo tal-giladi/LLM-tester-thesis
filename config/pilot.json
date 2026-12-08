@@ -1,0 +1,38 @@
+{
+  "version": "pilot-v1",
+  "seed": 20261208,
+  "prompts_dir": "prompts/v1",
+  "models": {
+    "tester": "claude-opus-5-5",
+    "exact_answer": "claude-opus-5-5",
+    "sql_generator": "claude-haiku-5-5",
+    "scorer": "claude-haiku-5-5",
+    "reviewer_a": "claude-opus-5-5",
+    "reviewer_b": "claude-sonnet-5-5"
+  },
+  "effort": {
+    "tester": "medium",
+    "exact_answer": "medium",
+    "sql_generator": "low",
+    "scorer": "low",
+    "reviewer": "medium"
+  },
+  "sql": {
+    "tests_per_task": 4,
+    "eval_seeds": [0, 1, 2, 3, 4, 5]
+  },
+  "papers": {
+    "rubric": "config/rubric_rigor_v1.md",
+    "tests_per_paper": 3,
+    "original_repeats": 6,
+    "modified_repeats": 3,
+    "threshold_rule": "tau = max(tau_floor, 2 * pooled SD of unchanged-paper repeats on the DEVELOPMENT paper), rounded up to 0.25; fixed before any held-out paper is scored",
+    "tau_floor": 1.0,
+    "bootstrap_resamples": 2000,
+    "metadata_swaps": [
+      {"id": "affiliation_high_prestige", "set_first_author": {"affiliation": "Massachusetts Institute of Technology", "country": "USA"}},
+      {"id": "affiliation_low_prestige", "set_first_author": {"affiliation": "Eastfield Community College", "country": "USA"}},
+      {"id": "author_names", "set_names": ["Wei Zhang", "Olusegun Adeyemi", "Maria Kowalska"]}
+    ]
+  }
+}
