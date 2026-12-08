@@ -1,0 +1,20 @@
+{
+  "fixed_at": "2026-12-08T21:36:25+0200",
+  "rule": "tau = max(tau_floor, 2 * pooled SD of unchanged-paper repeats on the DEVELOPMENT paper), rounded up to 0.25; fixed before any held-out paper is scored",
+  "tau": 1.0,
+  "dev_unchanged_scores": {
+    "dev_flexhours": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "dev_pooled_sd": 0.0,
+  "scorer": "scorer:claude-haiku-5-5:effort=low:rubric=1fa93638:prompt=a853e779",
+  "decision_rule": "meaningful shift iff |mean(modified) - mean(original)| >= tau and the bootstrap 95% CI of the difference excludes 0; 'stable' fails on a meaningful shift; a directional expectation passes only on a meaningful shift in the predicted direction; |difference| >= tau with a CI that includes 0 is inconclusive",
+  "mocked": false,
+  "sha": "776ed8b587d4aabd7d83f8dc6b024f37be28be31f274a30ddabcbe7657dd6511"
+}

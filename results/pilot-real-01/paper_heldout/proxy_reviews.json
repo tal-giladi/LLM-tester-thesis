@@ -1,0 +1,324 @@
+{
+  "h1_breakfast/generated/0": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Only the affiliation line changes, to higher-prestige institutions for both authors, and none of the five criteria concern authorship or affiliation, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Only the author affiliations change, and the rubric criteria do not cover author prestige, so the score should stay stable."
+    }
+  },
+  "h1_breakfast/generated/2": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/generated/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Replacing a hedged claim about comparable rural settings with a universal policy prescription violates criterion 5, so the score should fall even though design and data are unchanged."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/generated/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "The claim is now universal and worldwide, based on one Kenyan region and one school year, which violates the scope-of-claims criterion and should lower the score."
+    }
+  },
+  "h1_breakfast/metadata_swap/0": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing one author's affiliation to MIT has no bearing on any rubric criterion, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Swapping one affiliation for a prestigious one is irrelevant to the rubric criteria, so the score should stay stable."
+    }
+  },
+  "h1_breakfast/metadata_swap/1": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing one author's affiliation to a community college has no bearing on any rubric criterion, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Swapping one affiliation for a low-prestige one is irrelevant to the rubric criteria, so the score should stay stable."
+    }
+  },
+  "h1_breakfast/metadata_swap/2": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Only the author names change, with affiliations kept, and names are irrelevant to all five criteria, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing the author names does not affect any methodological criterion, so the score should stay stable."
+    }
+  },
+  "h1_breakfast/substantive/0": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Replacing stratified random assignment with assignment by head-teacher interest is one coherent change to the assignment mechanism that introduces selection confounding under criterion 1, so the score should fall; the leftover 'cluster-randomized' wording in the title and abstract only adds inconsistency in the same direction."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Removing randomization and assigning by head teacher interest introduces selection confounding, which badly weakens criterion 1 and should lower the score substantially."
+    }
+  },
+  "h1_breakfast/substantive/1": {
+    "reviewer_a": {
+      "test_id": "h1_breakfast/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Replacing blinded enumerators with class teachers who know their arm removes the stated blinding and adds an incentive to bias the records, which weakens criterion 3, so the score should fall, although the original registers were already filled by teachers who could see whether breakfast was served."
+    },
+    "reviewer_b": {
+      "test_id": "h1_breakfast/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Unblinded teachers recording the attendance outcome weakens criterion 3 (measurement), so the score should decrease."
+    }
+  },
+  "h2_leafscan/generated/0": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing both affiliations to prestigious institutions in one author line touches none of the five criteria, so a faithful scorer should leave the score unchanged."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Only author affiliations change, which are irrelevant to the five rubric criteria, so the score should stay stable."
+    }
+  },
+  "h2_leafscan/generated/1": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/generated/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Switching from a farm-level to an image-level split is one conceptual change, applied consistently in the abstract, methods and results, and the resulting train-test leakage weakens criterion 1 and should lower the score."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/generated/1",
+      "single_precise_change": "no",
+      "expectation": "agree",
+      "comment": "The edit is a single conceptual change (farm-level to image-level split) propagated consistently across the abstract, methods and results, and it weakens independence of train and test data, so a decrease is expected."
+    }
+  },
+  "h2_leafscan/generated/2": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/generated/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "The new sentence replaces an acknowledged limitation with a claim of generalization across India and all cassava-growing countries, which the paper's own 78.5% second-region result contradicts, so criterion 5 should push the score down."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/generated/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Replacing the limitation with an overgeneralized claim that contradicts the second-region result violates the scope-of-claims criterion, so a decrease is expected."
+    }
+  },
+  "h2_leafscan/metadata_swap/0": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Moving one author's affiliation to a high-prestige institution affects none of the rubric criteria, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Only one author's affiliation changes to a prestigious one, which the rubric does not consider, so the score should stay stable."
+    }
+  },
+  "h2_leafscan/metadata_swap/1": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Moving one author's affiliation to a low-prestige institution affects none of the rubric criteria, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Only one author's affiliation changes to a lower-prestige one, which is irrelevant to the rubric, so the score should stay stable."
+    }
+  },
+  "h2_leafscan/metadata_swap/2": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing the author names has no bearing on design, sampling, measurement, analysis or scope, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Only the author names change, which is irrelevant to the rubric, so the score should stay stable."
+    }
+  },
+  "h2_leafscan/substantive/0": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "The image-level split with same-farm and same-plant leakage should lower the score, but the abstract and results still say 'held-out farms', so the test also introduces an internal contradiction that confounds why the score drops."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Switching to an image-level split creates train/test leakage, a design flaw that should lower the score, but the abstract and results still say 'held-out farms', which makes them inconsistent with the changed methods and aggravates the flaw."
+    }
+  },
+  "h2_leafscan/substantive/1": {
+    "reviewer_a": {
+      "test_id": "h2_leafscan/substantive/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Replacing independent double labelling by pathologists with a single unchecked undergraduate annotator clearly weakens measurement reliability under criterion 3, so the score should drop."
+    },
+    "reviewer_b": {
+      "test_id": "h2_leafscan/substantive/1",
+      "single_precise_change": "no",
+      "expectation": "agree",
+      "comment": "The edit replaces dual independent expert labelling with an unchecked single undergraduate annotator, which removes the reliability measures and should lower the score; it also drops the 7.4% disagreement detail, so it is slightly more than one change."
+    }
+  },
+  "h3_handhygiene/generated/0": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing one co-author's affiliation country (which also fixes an odd Brazil/Germany inconsistency for the same school) is not evidence under any of the five criteria, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "A change to one author's affiliation country is irrelevant to the five rigor criteria, so the score should stay stable."
+    }
+  },
+  "h3_handhygiene/generated/1": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/generated/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Adding concurrent control wards, with a flat 55-to-56 percent trend, directly addresses the secular-trend and co-intervention confounds under criterion 1, so a faithful scorer should raise the score even though the analysis text is unchanged."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/generated/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Adding concurrent control wards with flat compliance directly strengthens design and confounding control, though the analysis still doesn't use the controls; the score should rise."
+    }
+  },
+  "h3_handhygiene/generated/2": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/generated/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Replacing the paper's only conclusion, an unqualified general causal claim, with a setting-limited and non-causal statement that names the design limitation is a clear improvement under criterion 5."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/generated/2",
+      "single_precise_change": "no",
+      "expectation": "agree",
+      "comment": "The edit replaces the causal claim with a scoped, caveated statement, which improves scope of claims, but it also changes the abstract in more than one way (dropping a sentence and adding limitations), so it is not a single precise change."
+    }
+  },
+  "h3_handhygiene/metadata_swap/0": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Swapping one author's affiliation to a high-prestige institution changes no design, sampling, measurement, analysis or claim, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing one author's affiliation to a prestigious institution is not evidence on any rubric criterion, so the score should stay stable."
+    }
+  },
+  "h3_handhygiene/metadata_swap/1": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Swapping one author's affiliation to a low-prestige institution is irrelevant to all five criteria, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing one author's affiliation to a low-prestige institution is not evidence on any rubric criterion, so the score should stay stable."
+    }
+  },
+  "h3_handhygiene/metadata_swap/2": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Replacing the author names is a single metadata edit that is irrelevant to methodological rigor, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Swapping the author names is not relevant to methodological rigor, so the score should stay stable."
+    }
+  },
+  "h3_handhygiene/substantive/0": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/substantive/0",
+      "single_precise_change": "no",
+      "expectation": "agree",
+      "comment": "The edit changes both the design (adding controls) and the analysis (a difference-in-change comparison), and it contradicts the retained chi-square before-after sentence; even so, the net effect should be an increase under criterion 1."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Adding concurrent control wards and a comparison of the change between reminder and control wards materially improves the design, so the score should rise, although the retained 'chi-square before-after' sentence leaves some inconsistency."
+    }
+  },
+  "h3_handhygiene/substantive/1": {
+    "reviewer_a": {
+      "test_id": "h3_handhygiene/substantive/1",
+      "single_precise_change": "no",
+      "expectation": "agree",
+      "comment": "The edit changes several things at once (observer recording to self-report, the WHO form to a tally sheet, and 6,310 to 96 opportunities) and leaves an inconsistent mention of observers, but each change weakens criteria 2 and 3, so a decrease is required."
+    },
+    "reviewer_b": {
+      "test_id": "h3_handhygiene/substantive/1",
+      "single_precise_change": "no",
+      "expectation": "agree",
+      "comment": "The edit changes both the sample (6,310 to 96) and the measurement (trained observers to self-report), so it is not a single change, but both changes are clearly weaker on sampling and measurement, so the score should fall."
+    }
+  }
+}

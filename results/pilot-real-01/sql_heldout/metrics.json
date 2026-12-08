@@ -1,0 +1,179 @@
+{
+  "split": "heldout",
+  "tasks": 6,
+  "methods": {
+    "generated": {
+      "tests_designed": 24,
+      "test_validity": {
+        "valid": 24
+      },
+      "valid_rate": 1.0,
+      "outcomes_all_runs": {
+        "pass": 148,
+        "violation": 20
+      },
+      "detection_injected": {
+        "all": {
+          "flagged": 16,
+          "of": 18
+        },
+        "valid": {
+          "flagged": 16,
+          "of": 18
+        }
+      },
+      "detection_natural": {
+        "all": {
+          "flagged": 2,
+          "of": 3
+        },
+        "valid": {
+          "flagged": 2,
+          "of": 3
+        }
+      },
+      "false_alarm_correct": {
+        "all": {
+          "flagged": 0,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_natural_correct": {
+        "all": {
+          "flagged": 0,
+          "of": 9
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 9
+        }
+      },
+      "tasks_with_a_valid_test": 6
+    },
+    "exact_answer": {
+      "tests_designed": 24,
+      "test_validity": {
+        "valid": 24
+      },
+      "valid_rate": 1.0,
+      "outcomes_all_runs": {
+        "pass": 124,
+        "violation": 44
+      },
+      "detection_injected": {
+        "all": {
+          "flagged": 18,
+          "of": 18
+        },
+        "valid": {
+          "flagged": 18,
+          "of": 18
+        }
+      },
+      "detection_natural": {
+        "all": {
+          "flagged": 3,
+          "of": 3
+        },
+        "valid": {
+          "flagged": 3,
+          "of": 3
+        }
+      },
+      "false_alarm_correct": {
+        "all": {
+          "flagged": 0,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_natural_correct": {
+        "all": {
+          "flagged": 0,
+          "of": 9
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 9
+        }
+      },
+      "tasks_with_a_valid_test": 6
+    },
+    "fixed_rules": {
+      "tests_designed": 18,
+      "test_validity": {
+        "valid": 15,
+        "not_applicable": 2,
+        "unsound": 1
+      },
+      "valid_rate": 0.833,
+      "outcomes_all_runs": {
+        "pass": 105,
+        "precondition_failed": 14,
+        "violation": 7
+      },
+      "detection_injected": {
+        "all": {
+          "flagged": 3,
+          "of": 18
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 18
+        }
+      },
+      "detection_natural": {
+        "all": {
+          "flagged": 0,
+          "of": 3
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 3
+        }
+      },
+      "false_alarm_correct": {
+        "all": {
+          "flagged": 2,
+          "of": 12
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 12
+        }
+      },
+      "false_alarm_natural_correct": {
+        "all": {
+          "flagged": 2,
+          "of": 9
+        },
+        "valid": {
+          "flagged": 0,
+          "of": 9
+        }
+      },
+      "tasks_with_a_valid_test": 6
+    }
+  },
+  "candidates": {
+    "correct": 12,
+    "injected_wrong": 18,
+    "natural_correct": 9,
+    "natural_wrong": 3
+  },
+  "wrong_candidates": 21,
+  "caught_only_by_generated_valid_tests": [],
+  "caught_by_baselines_valid_but_not_generated": [
+    "clinic_q3/generated_without_definitions",
+    "clinic_q3/mutant:no_specialty",
+    "library_q2/mutant:boundary"
+  ],
+  "missed_by_every_method": []
+}

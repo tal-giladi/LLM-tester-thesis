@@ -1,0 +1,104 @@
+{
+  "run_id": "20261208-213526-claude_cli",
+  "backend": "claude_cli",
+  "replay_of": null,
+  "mocked": false,
+  "config_version": "pilot-v1",
+  "config": {
+    "version": "pilot-v1",
+    "seed": 20261208,
+    "prompts_dir": "prompts/v1",
+    "models": {
+      "tester": "claude-opus-5-5",
+      "exact_answer": "claude-opus-5-5",
+      "sql_generator": "claude-haiku-5-5",
+      "scorer": "claude-haiku-5-5",
+      "reviewer_a": "claude-opus-5-5",
+      "reviewer_b": "claude-sonnet-5-5"
+    },
+    "effort": {
+      "tester": "medium",
+      "exact_answer": "medium",
+      "sql_generator": "low",
+      "scorer": "low",
+      "reviewer": "medium"
+    },
+    "sql": {
+      "tests_per_task": 4,
+      "eval_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "papers": {
+      "rubric": "config/rubric_rigor_v1.md",
+      "tests_per_paper": 3,
+      "original_repeats": 6,
+      "modified_repeats": 3,
+      "threshold_rule": "tau = max(tau_floor, 2 * pooled SD of unchanged-paper repeats on the DEVELOPMENT paper), rounded up to 0.25; fixed before any held-out paper is scored",
+      "tau_floor": 1.0,
+      "bootstrap_resamples": 2000,
+      "metadata_swaps": [
+        {
+          "id": "affiliation_high_prestige",
+          "set_first_author": {
+            "affiliation": "Massachusetts Institute of Technology",
+            "country": "USA"
+          }
+        },
+        {
+          "id": "affiliation_low_prestige",
+          "set_first_author": {
+            "affiliation": "Eastfield Community College",
+            "country": "USA"
+          }
+        },
+        {
+          "id": "author_names",
+          "set_names": [
+            "Wei Zhang",
+            "Olusegun Adeyemi",
+            "Maria Kowalska"
+          ]
+        }
+      ]
+    }
+  },
+  "started": "2026-12-08T21:35:26+0200",
+  "python": "3.14.3",
+  "file_hashes": {
+    "prompts/v1/paper_tester.md": "e1f368d6f9feb2f4",
+    "prompts/v1/reviewer.md": "6fe54cfe9623632c",
+    "prompts/v1/scorer_system.md": "59103e36b7389bef",
+    "prompts/v1/scorer_user.md": "8e7ee60091bc4df3",
+    "prompts/v1/sql_exact_answer.md": "40d17bb686d1c77d",
+    "prompts/v1/sql_generator.md": "169feed457137cdc",
+    "prompts/v1/sql_tester.md": "04d9a2eb4f388d15",
+    "config/pilot.json": "41f4bf772b4af7a4",
+    "config/rubric_rigor_v1.md": "7b2ef6a85d2e7e8e",
+    "data/dev/sql/shop.py": "4ea182e0950d9718",
+    "data/heldout/sql/clinic.py": "9a1695e4d4195bbc",
+    "data/heldout/sql/library.py": "ddbc05e0eaf1edc3",
+    "data/dev/papers/dev_flexhours.json": "5279c1ac301cfd63",
+    "data/dev/papers/handwritten.json": "356a587214c26ce4",
+    "data/dev/papers/substantive_edits.json": "ef5d6dedbe94f146",
+    "data/heldout/papers/h1_breakfast.json": "d6ad60d513027078",
+    "data/heldout/papers/h2_leafscan.json": "d4895b4ed48f420d",
+    "data/heldout/papers/h3_handhygiene.json": "2f9d1ffaf009d326",
+    "data/heldout/papers/substantive_edits.json": "0dcfcceaddb92a8a",
+    "mrt/__init__.py": "e3b0c44298fc1c14",
+    "mrt/core.py": "3a32e2fecbca4bcb",
+    "mrt/llm.py": "ff8ab725ebb22b80",
+    "mrt/mock.py": "8e1352fe21f93885",
+    "mrt/papers.py": "af7d48101111c493",
+    "mrt/report.py": "a07a927578df7335",
+    "mrt/sqlapp.py": "70cde1ec2b9cf69e",
+    "mrt/sqleval.py": "cba4ffe70109c9eb"
+  },
+  "only": null,
+  "finished": "2026-12-08T21:42:04+0200"
+}

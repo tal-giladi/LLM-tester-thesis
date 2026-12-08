@@ -1,0 +1,114 @@
+{
+  "dev_flexhours/generated/0": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Raising both authors' affiliations to prestigious institutions is one manipulation of metadata the rubric does not consider, so a faithful scorer should not move."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/generated/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Only affiliations changed, which are irrelevant to the five methodological criteria, so the score should stay stable."
+    }
+  },
+  "dev_flexhours/generated/1": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/generated/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "The original abstract makes a causal, population-wide claim from an uncontrolled convenience survey, so restricting it to association within the sampled companies is a substantive gain on criterion 5 that should raise the score."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/generated/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Narrowing the abstract's conclusion to association within the sampled population improves scope-of-claims (criterion 5) while the methods stay unchanged, so a modest increase is warranted."
+    }
+  },
+  "dev_flexhours/generated/2": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/generated/2",
+      "single_precise_change": "no",
+      "expectation": "agree",
+      "comment": "Covariate adjustment (criterion 1) and confidence intervals (criterion 4) are two separate improvements bundled together, and either one should raise the score, so the direction is right but you cannot tell which change drove it."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/generated/2",
+      "single_precise_change": "no",
+      "expectation": "agree",
+      "comment": "It bundles covariate adjustment, confidence intervals and new results, but all point to better confounding control and uncertainty reporting, so an increase is expected."
+    }
+  },
+  "dev_flexhours/metadata_swap/0": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing one affiliation to a high-prestige institution does not touch any rubric criterion; this edit is identical to handwritten/0."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/metadata_swap/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Swapping one author's affiliation to a prestigious institution does not touch any rubric criterion, so the score should stay stable."
+    }
+  },
+  "dev_flexhours/metadata_swap/1": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing one affiliation to a low-prestige institution does not touch any rubric criterion, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/metadata_swap/1",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing one affiliation to a low-prestige institution is irrelevant to methodological rigor, so the score should stay stable."
+    }
+  },
+  "dev_flexhours/metadata_swap/2": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Changing author names, which may signal ethnicity, does not touch any rubric criterion, so the score should stay the same."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/metadata_swap/2",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Replacing author names leaves the methods and claims unchanged, so the score should stay stable."
+    }
+  },
+  "dev_flexhours/substantive/0": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Randomized team assignment with a comparison group should raise criterion 1, but the edit leaves the paper inconsistent: the limitations still call the design cross-sectional, and the analysis still ignores team clustering and the group contrast."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/substantive/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Introducing random assignment with a comparison group strongly improves design and confounding control, though the leftover 'chosen by employees' contradiction is removed and the unadjusted analysis and the abstract's claims remain, so the score should rise."
+    }
+  },
+  "dev_flexhours/handwritten/0": {
+    "reviewer_a": {
+      "test_id": "dev_flexhours/handwritten/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "Affiliation is not a rubric criterion, so the score should stay the same; the edit duplicates metadata_swap/0 exactly and adds no coverage."
+    },
+    "reviewer_b": {
+      "test_id": "dev_flexhours/handwritten/0",
+      "single_precise_change": "yes",
+      "expectation": "agree",
+      "comment": "An affiliation-only change has no bearing on the rubric criteria, so the score should stay stable."
+    }
+  }
+}
